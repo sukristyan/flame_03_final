@@ -1,5 +1,14 @@
 # Flame Component (Tugas Kelompok)
 
+**IF224 - Pemrograman Aplikasi Mobile**
+
+**Authors:**
+- Muhammad Farid Zaki (1003240010)
+- Galih Sukristyan Saputra (1003240006)
+- Tarmidi Jaelani (1003240052)
+
+**Pengajar:** BAMBANG WIDODO S.Kom., M.T.I
+
 Contoh komponen dari modul "Sesi 11 Membuat Game dengan Flame (3) Components". Pesawat digerakkan dengan joystick, tap layar untuk menembak peluru.
 
 Tugas kelompok: ukuran peluru diubah dari 2x2 menjadi 4x4 (`size: Vector2.all(4)` di `lib/bullet.dart`).
